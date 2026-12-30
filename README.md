@@ -1,30 +1,60 @@
-# RoadFlare
+<p align="center">
+  <img src="./assets/roadflare-banner.jpg" alt="RoadFlare — Ride Together. Stay Alert." width="680" />
+</p>
 
-Android group convoy and live road-trip companion. Keep every rider on one customized map, share a link in WhatsApp, and call stops in one tap.
+<h1 align="center">RoadFlare</h1>
 
-- **Download latest APK:** [Releases → Latest](https://github.com/PugazharasanC/RoadFlare-Releases/releases/latest)
-- **Live browser preview (no install needed):** https://roadflare-8a67f.web.app
+<p align="center">
+  <strong>Stop answering "where are you?" calls.</strong><br />
+  One link shows who's on the way, who reached, and who can't find the gate — free, zero ads, works alongside WhatsApp.
+</p>
 
-## What RoadFlare Does
-- **Live convoy map:** Free vector map showing every rider's live pin, battery level, and stale/offline state.
-- **One-tap signals:** Send **Fuel**, **Break**, **Café**, or **SOS** (1.5 s press-and-hold safety trigger with a quick `112` dialer) with one-tap acknowledgments (`Got it`, `Stopping`, `Skip`) and WhatsApp share fallback.
-- **From, Via, and To routes:** Search places, pick any exact spot by moving the map pin, and add up to 5 via stops.
-- **In-app turn-by-turn navigation:** Heading-up follow camera, offline voice cues, automatic off-route rerouting, and a `Recenter` button — while fellow riders stay visible on the same map.
-- **Zero-install guest link:** Friends open your WhatsApp link in their phone browser to watch the ride live before installing.
+<p align="center">
+  <a href="https://github.com/PugazharasanC/RoadFlare-Releases/releases/latest"><strong>Download Latest Android APK →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://roadflare-8a67f.web.app"><strong>Watch Live (No Install)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/PugazharasanC/RoadFlare-Releases/issues">Report a Bug</a>
+</p>
 
-## How to Install
-1. Open [Releases → Latest](https://github.com/PugazharasanC/RoadFlare-Releases/releases/latest) and download **`RoadFlare-vX.Y.Z.apk`**.  
-   *(Ignore GitHub's automatic `Source code (zip)` and `(tar.gz)` links — this repo hosts APK releases only.)*
-2. Tap the downloaded APK on your Android phone (**Android 7.0+**) and allow **Install unknown apps** once if prompted.
-3. Tap **Continue with Google** (1 tap, no SMS OTP required).
+---
 
-## Automatic Updates
-Starting from **`v0.2.0`**, RoadFlare automatically checks for new releases and prompts you to download and install updates inside the app. You can also tap **Updates** on the Home screen anytime.
+## How It Works
 
-## Privacy & Safety
-- **Active rides only:** Live GPS sharing runs only while you start tracking for a ride and stops immediately when you tap **Stop GPS** or end the ride.
-- **SOS notice:** The SOS signal alerts your convoy members only — it is **not** an emergency-dispatch service and requires mobile network coverage.
-- **Source code:** This repository distributes compiled release APKs only; the application source code is private.
+![How RoadFlare works in three steps](./assets/how-it-works.svg)
 
-## Report a Bug or Share Feedback
-Found an issue on a ride? Open a report in [Issues](https://github.com/PugazharasanC/RoadFlare-Releases/issues) with your phone model, Android version, and the app version you installed.
+## Two Ways to Run a Group
+
+![RoadFlare supports two ride modes: Start Convoy and Pin Meetup](./assets/two-modes.svg)
+
+- **Start Convoy:** Everyone shares one locked **From → Via (up to 5) → To** route with live pins, off-route personal rejoin routing, and in-app turn-by-turn voice cues.
+- **Pin Meetup:** Drop one destination and a **Meet by** time — everyone routes from their own GPS and sees **`reached · can't find it · on the way`** live.
+
+## One-Tap Signals & Arrival Actions
+
+![RoadFlare one-tap signal deck and arrival buttons](./assets/signals-deck.svg)
+
+- **Zero typing while riding:** Send **Fuel**, **Break**, **Café**, or **SOS** (hold 1.5 s, quick `112` dialer) with one-tap acknowledgments (`Got it`, `Stopping too`, `Skip`) and WhatsApp fallback.
+- **Inside 500 m of destination:** Mark **`Reached`** (with **`Undo reached`**) or **`Can't find it`** so hosts know who's stuck at the gate.
+- **Pick on map + search:** Search places or drag the pin straight to the exact entrance, plus 1-tap **My location**.
+- **Host controls:** Edit title/schedule, switch planned **Convoy ↔ Meetup** inside **Manage ride**, pause invite links, remove riders, and delete ended rides.
+
+<!-- Add 2–3 real phone screenshots here after Ride #1 (Home, Live map + deck, Meetup summary). -->
+
+## Install in 30 Seconds (Android 7.0+)
+
+1. Open **[Releases → Latest](https://github.com/PugazharasanC/RoadFlare-Releases/releases/latest)** and tap **`RoadFlare-vX.Y.Z.apk`** *(ignore GitHub's automatic `Source code (zip)` and `(tar.gz)` links).*
+2. Allow **Install unknown apps** once when Android asks.  
+   *(If Play Protect warns about an unrecognized developer because RoadFlare isn't on Play Store yet, tap **More details → Install anyway**. Every release uses the same signing key.)*
+3. Tap **Continue with Google** (1 tap, no SMS OTP).
+
+## Good to Know
+
+- **Auto-updates:** RoadFlare checks for new versions when you open it and prompts you to update automatically. You can also tap **Check updates** at the bottom of Home.
+- **Battery tip (Xiaomi / OnePlus / Vivo / Realme):** Open **Profile → Permissions → Background GPS** and set Battery to **Unrestricted** so tracking stays alive with the screen locked.
+- **Privacy & SOS:** GPS sharing stops immediately when you tap **Stop GPS**, tap **Stop** on the navigation banner/notification, or end the ride. SOS alerts your convoy only — it is **not** emergency dispatch.
+- **Source code:** This repository hosts signed release APKs only; source code is private.
+
+## Feedback & Bugs
+
+Hit a snag on a ride? [Open an Issue](https://github.com/PugazharasanC/RoadFlare-Releases/issues) with your phone model, Android version, and app version (shown beside **Check updates**).

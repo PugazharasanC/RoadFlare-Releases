@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" width="960" height="232" role="img" aria-label="RoadFlare one-tap signal deck and arrival buttons">
+  <style>
+    .font { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    .hdr { font-size: 18px; font-weight: 800; fill: #F3F5F4; }
+    .sub { font-size: 13px; font-weight: 500; fill: #9AA5AC; }
+    .btn { font-size: 18px; font-weight: 800; text-anchor: middle; dominant-baseline: central; }
+    .hint { font-size: 11px; font-weight: 600; text-anchor: middle; }
+    .pill { font-size: 14px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <rect width="960" height="232" rx="20" fill="#161B1F" stroke="#2B353D" stroke-width="2" />
+  <text x="32" y="42" class="font hdr">One-tap highway deck</text>
+  <text x="928" y="42" class="font sub" text-anchor="end">Zero typing while riding  ·  Glove-friendly 48dp+ keys</text>
+
+  <!-- 4 main signal keys -->
+  <rect x="32" y="64" width="212" height="72" rx="12" fill="#C47B0E" />
+  <text x="138" y="94" class="font btn" fill="#161B1F">Fuel</text>
+  <text x="138" y="121" class="font hint" fill="#2A1D06">Need a pump stop</text>
+
+  <rect x="260" y="64" width="212" height="72" rx="12" fill="#1B5DA8" />
+  <text x="366" y="94" class="font btn" fill="#FFFFFF">Break</text>
+  <text x="366" y="121" class="font hint" fill="#DBEAFE">Quick pull-over</text>
+
+  <rect x="488" y="64" width="212" height="72" rx="12" fill="#1E6B45" />
+  <text x="594" y="94" class="font btn" fill="#FFFFFF">Café</text>
+  <text x="594" y="121" class="font hint" fill="#D1FAE5">Tea or refreshment</text>
+
+  <defs>
+    <clipPath id="sos-clip">
+      <rect x="716" y="64" width="212" height="72" rx="12" />
+    </clipPath>
+  </defs>
+  <rect x="716" y="64" width="212" height="72" rx="12" fill="#C92A2A" />
+  <rect x="716" y="64" width="96" height="72" fill="#7D1515" clip-path="url(#sos-clip)" />
+  <text x="822" y="94" class="font btn" fill="#FFFFFF">SOS</text>
+  <text x="822" y="121" class="font hint" fill="#FFD8D8">Hold 1.5 s  ·  Call 112</text>
+
+  <!-- Perimeter-gated arrival actions -->
+  <line x1="32" y1="158" x2="928" y2="158" stroke="#2B353D" stroke-width="1.5" />
+  <text x="32" y="191" class="font sub">Inside 500 m of destination:</text>
+
+  <rect x="242" y="172" width="160" height="38" rx="10" fill="#1E6B45" />
+  <text x="322" y="191" class="font pill" fill="#FFFFFF">Reached</text>
+
+  <rect x="416" y="172" width="176" height="38" rx="10" fill="#C47B0E" />
+  <text x="504" y="191" class="font pill" fill="#161B1F">Can't find it</text>
+
+  <rect x="606" y="172" width="172" height="38" rx="10" fill="none" stroke="#4ADE80" stroke-width="1.5" />
+  <text x="692" y="191" class="font pill" fill="#4ADE80">Undo reached</text>
+
+  <text x="928" y="195" class="font sub" text-anchor="end">SOS alerts group only</text>
+</svg>

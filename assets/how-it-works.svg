@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 186" width="960" height="186" role="img" aria-label="How RoadFlare works in three steps">
+  <style>
+    .font { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    .num { font-size: 12px; font-weight: 800; fill: #161B1F; text-anchor: middle; dominant-baseline: central; }
+    .title { font-size: 17px; font-weight: 800; fill: #F3F5F4; }
+    .body { font-size: 13px; font-weight: 500; fill: #9AA5AC; }
+  </style>
+
+  <rect width="960" height="186" rx="20" fill="#0F1417" stroke="#2B353D" stroke-width="2" />
+
+  <!-- Step 1 -->
+  <rect x="24" y="24" width="276" height="138" rx="14" fill="#161B1F" stroke="#2B353D" stroke-width="1.5" />
+  <circle cx="56" cy="56" r="14" fill="#E84C22" />
+  <text x="56" y="56" class="font num">1</text>
+  <text x="82" y="61" class="font title">Drop one link</text>
+  <text x="44" y="98" class="font body">Pick a Convoy route or Pin a Meetup</text>
+  <text x="44" y="118" class="font body">spot and share in WhatsApp in one tap.</text>
+  <text x="44" y="142" class="font body" fill="#FCA582">No SMS OTP · Google Sign-In</text>
+
+  <!-- Arrow 1 -->
+  <path d="M312 93 H332 M324 85 L334 93 L324 101" fill="none" stroke="#9AA5AC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Step 2 -->
+  <rect x="342" y="24" width="276" height="138" rx="14" fill="#161B1F" stroke="#2B353D" stroke-width="1.5" />
+  <circle cx="374" cy="56" r="14" fill="#4ADE80" />
+  <text x="374" y="56" class="font num">2</text>
+  <text x="400" y="61" class="font title">Watch live free</text>
+  <text x="362" y="98" class="font body">Friends open the link in their phone</text>
+  <text x="362" y="118" class="font body">browser immediately — zero install.</text>
+  <text x="362" y="142" class="font body" fill="#86EFAC">roadflare-8a67f.web.app</text>
+
+  <!-- Arrow 2 -->
+  <path d="M630 93 H650 M642 85 L652 93 L642 101" fill="none" stroke="#9AA5AC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Step 3 -->
+  <rect x="660" y="24" width="276" height="138" rx="14" fill="#161B1F" stroke="#2B353D" stroke-width="1.5" />
+  <circle cx="692" cy="56" r="14" fill="#60A5FA" />
+  <text x="692" y="56" class="font num">3</text>
+  <text x="718" y="61" class="font title">Join the live map</text>
+  <text x="680" y="98" class="font body">Install the Android APK to share GPS,</text>
+  <text x="680" y="118" class="font body">hear turn cues, and send Fuel / SOS.</text>
+  <text x="680" y="142" class="font body" fill="#93C5FD">Auto-updates on app open</text>
+</svg>
